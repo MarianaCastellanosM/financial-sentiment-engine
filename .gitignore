@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+models/*.joblib
+data/raw/
+.DS_Store
