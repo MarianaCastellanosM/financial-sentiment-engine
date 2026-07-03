@@ -132,7 +132,7 @@ The model improves with more articles analyzed (50 → 200) and is actively retr
 
 ```bash
 # 1. Clone
-git clone https://github.com/YOUR_USERNAME/financial-sentiment-engine.git
+git clone https://github.com/MarianaCastellanosM/financial-sentiment-engine.git
 cd financial-sentiment-engine
 
 # 2. Create virtual environment (Windows)
